@@ -1,1 +1,1 @@
-FROM couchdb:3.5.3
+FROM couchdb:3.5.4
